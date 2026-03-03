@@ -1,0 +1,14 @@
+C:\Users\Никита\Desktop\Алгоритмизация C#\praktiki\praktika3\praktika3\bin\Debug\net10.0\praktika3.exe
+C:\Users\Никита\Desktop\Алгоритмизация C#\praktiki\praktika3\praktika3\bin\Debug\net10.0\praktika3.deps.json
+C:\Users\Никита\Desktop\Алгоритмизация C#\praktiki\praktika3\praktika3\bin\Debug\net10.0\praktika3.runtimeconfig.json
+C:\Users\Никита\Desktop\Алгоритмизация C#\praktiki\praktika3\praktika3\bin\Debug\net10.0\praktika3.dll
+C:\Users\Никита\Desktop\Алгоритмизация C#\praktiki\praktika3\praktika3\bin\Debug\net10.0\praktika3.pdb
+C:\Users\Никита\Desktop\Алгоритмизация C#\praktiki\praktika3\praktika3\obj\Debug\net10.0\praktika3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Никита\Desktop\Алгоритмизация C#\praktiki\praktika3\praktika3\obj\Debug\net10.0\praktika3.AssemblyInfoInputs.cache
+C:\Users\Никита\Desktop\Алгоритмизация C#\praktiki\praktika3\praktika3\obj\Debug\net10.0\praktika3.AssemblyInfo.cs
+C:\Users\Никита\Desktop\Алгоритмизация C#\praktiki\praktika3\praktika3\obj\Debug\net10.0\praktika3.csproj.CoreCompileInputs.cache
+C:\Users\Никита\Desktop\Алгоритмизация C#\praktiki\praktika3\praktika3\obj\Debug\net10.0\praktika3.dll
+C:\Users\Никита\Desktop\Алгоритмизация C#\praktiki\praktika3\praktika3\obj\Debug\net10.0\refint\praktika3.dll
+C:\Users\Никита\Desktop\Алгоритмизация C#\praktiki\praktika3\praktika3\obj\Debug\net10.0\praktika3.pdb
+C:\Users\Никита\Desktop\Алгоритмизация C#\praktiki\praktika3\praktika3\obj\Debug\net10.0\praktika3.genruntimeconfig.cache
+C:\Users\Никита\Desktop\Алгоритмизация C#\praktiki\praktika3\praktika3\obj\Debug\net10.0\ref\praktika3.dll
